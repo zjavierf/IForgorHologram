@@ -157,3 +157,6 @@ Everything can be tweaked to your liking from the in-game settings menu:
 ## Credits
 - Inspiration from `IForgor` Mod
 - Method to grab the sabers current angle taken from `IForgor` Mod
+
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
